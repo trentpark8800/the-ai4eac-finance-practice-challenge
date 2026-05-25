@@ -9,8 +9,11 @@ wheels/
 # Virtual environments
 .venv
 
+# Editor
+.vscode
+.cursor
+
 # Data
-data/
 *.csv
 *.txt
 *.db
